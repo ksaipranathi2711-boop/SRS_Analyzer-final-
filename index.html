@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI-Powered Software Requirement Analyzer</title>
+<meta name="claude:search" content="Dashboard for Software Requirements Specification (SRS) PDFs with demo login. Upload a PDF to extract, clean, chunk and summarize its text, and keep results in a document library in your browser. AI features are marked Coming Soon. Dark glass design with sidebar.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="auth" hidden><div class="card">
+<h1>SRS Analyzer</h1><h2 id="mode">Log in</h2>
+<input id="user" placeholder="Username" aria-label="Username" autocomplete="username">
+<input id="pass" type="password" placeholder="Password" aria-label="Password">
+<label><input type="checkbox" id="show"> Show password</label><p></p>
+<button id="login">Log in</button><button id="swap" class="alt">Create account</button>
+<p id="err" role="alert"></p>
+<small>Prototype demo authentication, stored only in this browser. It is not production-grade security, so don’t reuse a real password.</small>
+</div></div>
+<div id="app" hidden><button id="menu">Menu</button><aside></aside><main></main></div>
+<div id="toast" role="status" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
